@@ -58,20 +58,22 @@
     <button onclick="add('/')">/</button>
     <button onclick="add('*')">*</button>
     <button onclick="add('-')">-</button>
+    <button onclick="add('+')">+</button
+     <button onclick="calculate()">=</button>
 
     <br>
 
     <button onclick="add('7')">7</button>
     <button onclick="add('8')">8</button>
     <button onclick="add('9')">9</button>
-    <button onclick="add('+')">+</button>
+    
 
     <br>
 
     <button onclick="add('4')">4</button>
     <button onclick="add('5')">5</button>
     <button onclick="add('6')">6</button>
-    <button onclick="calculate()">=</button>
+   
 
     <br>
 
